@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+/.venv/
+/archive/
+/archive.zip
+/dataset_yolo/
+/yolo11n.pt
+/other/
+/placas_autorizadas.json
+/reporte/reporte.pdf
+/reporte/reporte.tex
